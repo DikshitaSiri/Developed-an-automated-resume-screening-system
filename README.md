@@ -1,0 +1,1 @@
+This project is an AI-powered resume screening system that analyzes and ranks resumes based on a given job description. It uses NLP techniques, TF-IDF, and semantic similarity to extract skills and compute match scores, enabling faster and more accurate candidate shortlisting.
